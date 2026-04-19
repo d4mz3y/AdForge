@@ -18,7 +18,7 @@ const Navbar = () => {
       } max-[900px]:px-6 max-[900px]:py-[18px]`}
     >
       <div className="font-bebas text-[26px] tracking-[3px] text-white">
-        Ad<span className="text-amber">Forge</span>
+        AdVanta <span className="text-amber">AI</span>
       </div>
       <ul className="flex gap-9 list-none max-[900px]:hidden items-center">
         <li>

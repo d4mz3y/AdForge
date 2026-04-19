@@ -11,7 +11,7 @@ const CTA = () => {
         <p className="text-lg text-black/65 max-w-[520px] mx-auto mb-11 leading-[1.6] font-medium">
           Book a free 30-minute strategy call. We'll audit your current situation and show you exactly where the opportunity is — no obligation.
         </p>
-        <a href="mailto:hello@adforge.com" className="btn-dark">Book Your Free Strategy Call →</a>
+        <a href="mailto:hello@advantaai.com" className="btn-dark">Book Your Free Strategy Call →</a>
       </div>
     </section>
   );
