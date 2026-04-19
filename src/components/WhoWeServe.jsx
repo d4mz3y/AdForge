@@ -3,13 +3,13 @@ import Reveal from './Reveal';
 
 const WhoWeServe = () => {
   return (
-    <section id="who" className="py-[100px] px-12 max-[900px]:py-[72px] max-[900px]:px-6">
+    <section id="who" className="py-[72px] px-6 md:py-[100px] md:px-12">
       <Reveal>
         <div className="section-tag">Who We Serve</div>
         <h2 className="text-[clamp(42px,5vw,72px)] leading-[0.95] tracking-[1px] mb-5">
           BUILT FOR TWO<br />TYPES OF BUSINESS
         </h2>
-        <div className="grid grid-cols-2 gap-6 mt-[60px] max-[900px]:grid-cols-1 max-[900px]:gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-6 mt-[60px]">
           
           <div className="bg-card border border-border p-12 relative overflow-hidden transition-colors duration-300 hover:border-amber group">
             <div className="absolute bottom-0 right-0 w-[120px] h-[120px] serve-radial-bg"></div>

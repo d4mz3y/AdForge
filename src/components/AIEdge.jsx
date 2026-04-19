@@ -3,13 +3,13 @@ import Reveal from './Reveal';
 
 const AIEdge = () => {
   return (
-    <section className="relative overflow-hidden py-[100px] px-12 max-[900px]:py-[72px] max-[900px]:px-6">
-      <div className="absolute top-1/2 right-[-40px] -translate-y-1/2 font-bebas text-[400px] text-amber/5 leading-none pointer-events-none tracking-[-20px] max-[900px]:hidden">
+    <section className="relative overflow-hidden py-[72px] px-6 md:py-[100px] md:px-12">
+      <div className="hidden md:block absolute top-1/2 right-[-40px] -translate-y-1/2 font-bebas text-[400px] text-amber/5 leading-none pointer-events-none tracking-[-20px]">
         AI
       </div>
       
       <Reveal>
-        <div className="grid grid-cols-2 gap-20 items-center mt-16 max-[900px]:grid-cols-1 max-[900px]:gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center mt-16">
           <div>
             <div className="section-tag">Our Edge</div>
             <h2 className="text-[clamp(42px,5vw,72px)] leading-[0.95] tracking-[1px] mb-5">

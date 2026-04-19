@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 const Services = () => {
   return (
-    <section id="services" className="py-[100px] px-12 max-[900px]:py-[72px] max-[900px]:px-6">
+    <section id="services" className="py-[72px] px-6 md:py-[100px] md:px-12">
       <Reveal>
         <div className="flex justify-between items-end mb-14 flex-wrap gap-8">
           <div>
@@ -15,7 +15,7 @@ const Services = () => {
           <p className="section-sub mb-5">Everything you need to acquire customers, cut costs, and scale — under one roof.</p>
         </div>
         
-        <div className="grid grid-cols-3 gap-0.5 bg-border max-[900px]:grid-cols-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0.5 bg-border">
           <div className="bg-dark p-11 relative overflow-hidden transition-colors duration-300 hover:bg-card group cursor-default">
             <div className="font-bebas text-6xl text-white/5 leading-none mb-6 transition-colors duration-300 group-hover:text-amber">01</div>
             <div className="text-[28px] mb-4">📱</div>

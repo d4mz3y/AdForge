@@ -3,13 +3,13 @@ import Reveal from './Reveal';
 
 const Problem = () => {
   return (
-    <section id="problem" className="bg-dark border-y border-border py-[100px] px-12 max-[900px]:py-[72px] max-[900px]:px-6">
+    <section id="problem" className="bg-dark border-y border-border py-[72px] px-6 md:py-[100px] md:px-12">
       <Reveal>
         <div className="section-tag">The Problem</div>
         <h2 className="text-[clamp(42px,5vw,72px)] leading-[0.95] tracking-[1px] mb-5">
           YOUR COMPETITORS ARE<br />OUTSPENDING YOU.
         </h2>
-        <div className="grid grid-cols-2 gap-20 items-center mt-16 max-[900px]:grid-cols-1 max-[900px]:gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center mt-16">
           <ul className="list-none flex flex-col gap-5">
             <li className="flex gap-4 items-start p-5 bg-red-accent/5 border border-red-accent/15 border-l-4 border-l-red-accent">
               <span className="text-red-accent text-lg shrink-0 mt-0.5">✗</span>

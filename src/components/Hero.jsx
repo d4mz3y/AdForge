@@ -2,7 +2,7 @@ import React from 'react';
 
 const Hero = () => {
   return (
-    <section className="min-h-screen grid grid-cols-2 items-center pt-[140px] px-12 pb-20 relative overflow-hidden max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:pt-[120px] max-[900px]:pb-[60px]">
+    <section className="min-h-screen grid grid-cols-1 md:grid-cols-2 items-center pt-[120px] md:pt-[140px] px-6 md:px-12 pb-[60px] md:pb-20 relative overflow-hidden">
       <div className="absolute top-[-100px] right-[-200px] w-[700px] h-[700px] hero-radial-bg pointer-events-none"></div>
       <div className="absolute inset-0 hero-grid-pattern"></div>
       
@@ -25,7 +25,7 @@ const Hero = () => {
         </div>
       </div>
       
-      <div className="flex flex-col items-end gap-5 relative z-10 max-[900px]:hidden">
+      <div className="hidden md:flex flex-col items-end gap-5 relative z-10">
         <div className="bg-card border border-border p-6 px-8 w-[260px] relative overflow-hidden animate-float-in">
           <div className="absolute top-0 left-0 w-[3px] h-full bg-amber"></div>
           <div className="font-bebas text-[52px] text-amber leading-none mb-1">3X</div>

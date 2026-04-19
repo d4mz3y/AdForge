@@ -2,7 +2,7 @@ import React from 'react';
 
 const CTA = () => {
   return (
-    <section id="contact" className="bg-amber py-[100px] px-12 text-center relative overflow-hidden max-[900px]:py-[72px] max-[900px]:px-6">
+    <section id="contact" className="bg-amber py-[72px] px-6 md:py-[100px] md:px-12 text-center relative overflow-hidden">
       <div className="absolute inset-0 cta-grid-pattern"></div>
       <div className="relative z-10">
         <h2 className="font-bebas text-[clamp(52px,7vw,100px)] text-black leading-[0.9] mb-6">

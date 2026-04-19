@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 const Pricing = () => {
   return (
-    <section id="pricing" className="bg-dark border-t border-border py-[100px] px-12 max-[900px]:py-[72px] max-[900px]:px-6">
+    <section id="pricing" className="bg-dark border-t border-border py-[72px] px-6 md:py-[100px] md:px-12">
       <Reveal>
         <div className="section-tag">Investment</div>
         <h2 className="text-[clamp(42px,5vw,72px)] leading-[0.95] tracking-[1px] mb-5">
@@ -11,7 +11,7 @@ const Pricing = () => {
         </h2>
         <p className="section-sub">Simple, honest pricing. Ad spend budget is separate and always yours — we manage it, you own it.</p>
         
-        <div className="grid grid-cols-3 gap-0.5 bg-border mt-[60px] max-[900px]:grid-cols-1">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-0.5 bg-border mt-[60px]">
           
           <div className="bg-dark p-11 px-9 relative transition-colors duration-300 hover:bg-card">
             <div className="font-barlow-condensed text-xs font-bold tracking-[3px] uppercase text-muted mb-5">Starter</div>
