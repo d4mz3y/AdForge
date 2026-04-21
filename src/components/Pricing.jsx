@@ -15,10 +15,10 @@ const Pricing = () => {
           
           <div className="bg-dark p-11 px-9 relative transition-colors duration-300 hover:bg-card">
             <div className="font-barlow-condensed text-xs font-bold tracking-[3px] uppercase text-muted mb-5">Starter</div>
-            <div className="font-bebas text-6xl text-white leading-none mb-1">
-              <sup className="text-[28px] align-top mt-3 inline-block text-amber">$</sup>1,200
+            <div className="font-bebas text-[42px] text-white leading-none mb-1 mt-2">
+              Custom Quote
             </div>
-            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">/ month</div>
+            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">Tailored to your needs</div>
             <ul className="list-none flex flex-col gap-3 mb-9">
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> 1 platform (Meta or TikTok)</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Up to 8 ad creatives/month</li>
@@ -26,16 +26,16 @@ const Pricing = () => {
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Monthly performance report</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Email support</li>
             </ul>
-            <a href="#contact" className="btn-ghost">Get Started</a>
+            <a href="#contact" className="btn-ghost">Request a Quote</a>
           </div>
           
           <div className="bg-card w-full h-full p-11 px-9 relative transition-colors duration-300">
             <div className="absolute top-[-1px] left-1/2 -translate-x-1/2 bg-amber text-black font-barlow-condensed text-[10px] font-bold tracking-[3px] py-1 px-4 whitespace-nowrap">MOST POPULAR</div>
             <div className="font-barlow-condensed text-xs font-bold tracking-[3px] uppercase text-muted mb-5">Growth</div>
-            <div className="font-bebas text-6xl text-white leading-none mb-1">
-              <sup className="text-[28px] align-top mt-3 inline-block text-amber">$</sup>2,500
+            <div className="font-bebas text-[42px] text-white leading-none mb-1 mt-2">
+              Custom Pricing
             </div>
-            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">/ month</div>
+            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">Variable based on scope</div>
             <ul className="list-none flex flex-col gap-3 mb-9">
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> 2 platforms (Meta + TikTok)</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Up to 20 ad creatives/month</li>
@@ -44,15 +44,15 @@ const Pricing = () => {
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Bi-weekly strategy calls</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Priority support</li>
             </ul>
-            <a href="#contact" className="btn-primary w-full text-center">Most Popular</a>
+            <a href="#contact" className="btn-primary w-full text-center">Get an Estimate</a>
           </div>
           
           <div className="bg-dark p-11 px-9 relative transition-colors duration-300 hover:bg-card">
             <div className="font-barlow-condensed text-xs font-bold tracking-[3px] uppercase text-muted mb-5">Scale</div>
-            <div className="font-bebas text-6xl text-white leading-none mb-1">
-              <sup className="text-[28px] align-top mt-3 inline-block text-amber">$</sup>4,500
+            <div className="font-bebas text-[42px] text-white leading-none mb-1 mt-2">
+              Variable Pricing
             </div>
-            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">/ month</div>
+            <div className="text-[13px] text-muted mb-8 font-barlow-condensed tracking-[1px]">Built for your structure</div>
             <ul className="list-none flex flex-col gap-3 mb-9">
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> All platforms</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Unlimited creatives</li>
@@ -61,7 +61,7 @@ const Pricing = () => {
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Weekly strategy sessions</li>
               <li className="text-[13px] text-white/65 flex gap-2.5 items-center leading-[1.5]"><span className="text-amber font-bold shrink-0">✓</span> Performance-based bonuses</li>
             </ul>
-            <a href="#contact" className="btn-ghost">Let's Talk</a>
+            <a href="#contact" className="btn-ghost">Request a Quote</a>
           </div>
           
         </div>

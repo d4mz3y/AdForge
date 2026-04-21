@@ -1,5 +1,8 @@
 import React from 'react';
 import Reveal from './Reveal';
+import iconMobile from '../assets/images/icon_mobile_1776694698193.png';
+import iconClapperboard from '../assets/images/icon_clapperboard_1776694783178.png';
+import iconLightning from '../assets/images/icon_lightning_1776694031688.png';
 
 const Services = () => {
   return (
@@ -18,7 +21,7 @@ const Services = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0.5 bg-border">
           <div className="bg-dark p-11 relative overflow-hidden transition-colors duration-300 hover:bg-card group cursor-default">
             <div className="font-bebas text-6xl text-white/5 leading-none mb-6 transition-colors duration-300 group-hover:text-amber">01</div>
-            <div className="text-[28px] mb-4">📱</div>
+            <img src={iconMobile} alt="Mobile" className="w-[36px] h-[36px] object-contain mb-4" />
             <h3 className="font-barlow-condensed text-xl font-bold tracking-[1px] uppercase mb-3 text-white">Social Media Ad Management</h3>
             <p className="text-sm leading-[1.7] text-white/50">Data-driven campaign management across Meta, TikTok, and Instagram. We build, test, and optimize your ads for maximum return on every dollar spent.</p>
             <span className="inline-block mt-5 font-barlow-condensed text-[11px] tracking-[2px] uppercase text-amber border border-amber/30 py-1 px-2.5">Meta · TikTok · Instagram</span>
@@ -26,7 +29,7 @@ const Services = () => {
           
           <div className="bg-dark p-11 relative overflow-hidden transition-colors duration-300 hover:bg-card group cursor-default">
             <div className="font-bebas text-6xl text-white/5 leading-none mb-6 transition-colors duration-300 group-hover:text-amber">02</div>
-            <div className="text-[28px] mb-4">🎬</div>
+            <img src={iconClapperboard} alt="Clapperboard" className="w-[36px] h-[36px] object-contain mb-4" />
             <h3 className="font-barlow-condensed text-xl font-bold tracking-[1px] uppercase mb-3 text-white">UGC Ad Creation</h3>
             <p className="text-sm leading-[1.7] text-white/50">Authentic user-generated content that converts — produced with AI tools and real creator direction. Lower CPMs, higher trust, faster testing at scale.</p>
             <span className="inline-block mt-5 font-barlow-condensed text-[11px] tracking-[2px] uppercase text-amber border border-amber/30 py-1 px-2.5">AI-Powered · High Volume</span>
@@ -58,7 +61,7 @@ const Services = () => {
           
           <div className="bg-dark p-11 relative overflow-hidden transition-colors duration-300 hover:bg-card group cursor-default">
             <div className="font-bebas text-6xl text-white/5 leading-none mb-6 transition-colors duration-300 group-hover:text-amber">06</div>
-            <div className="text-[28px] mb-4">⚡</div>
+            <img src={iconLightning} alt="Lightning" className="w-[36px] h-[36px] object-contain mb-4" />
             <h3 className="font-barlow-condensed text-xl font-bold tracking-[1px] uppercase mb-3 text-white">Growth Consulting</h3>
             <p className="text-sm leading-[1.7] text-white/50">Strategic advisory for brands who want to understand their numbers, build sustainable ad systems, and scale without burning budget on guesswork.</p>
             <span className="inline-block mt-5 font-barlow-condensed text-[11px] tracking-[2px] uppercase text-amber border border-amber/30 py-1 px-2.5">Strategy · Reporting · Scaling</span>
